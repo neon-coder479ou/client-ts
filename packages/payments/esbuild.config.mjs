@@ -5,7 +5,7 @@ const config = {
   bundle: true,
   format: "esm",
   outfile: "dist/index.js",
-  external: ["crypto"],
+  external: ["@nillion/core", "crypto"],
   logLevel: "info",
 };
 
